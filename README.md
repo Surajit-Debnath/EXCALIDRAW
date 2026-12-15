@@ -10,6 +10,7 @@ cretae turbo.json file in the node js folder and add
     }
 }
 ```
+this is applicable for react application as well
 ### Issue in ui tsconfig.json
 add root dir
 ```sh
@@ -67,5 +68,12 @@ at last from root directory do
 ```sh
 pnpm install
 ```
-
+### initialize hhtp and ws backend
+go to thier root folders and run the respective command
+```sh
+pnpm add express @types/express
+```
+```sh
+pnpm add ws @types/ws
+```
 
