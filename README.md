@@ -1,3 +1,15 @@
+### Turbo Build optimization for node.js application
+cretae turbo.json file in the node js folder and add
+```sh
+{
+    "extends":["//"],
+    "tasks":{
+        "build":{
+          "outputs":["dist/**"]
+        }
+    }
+}
+```
 ### Issue in ui tsconfig.json
 add root dir
 ```sh
@@ -31,3 +43,29 @@ if npm
     "@repo/typescript-config":"*"
   },
 ```
+add scripts
+```sh
+    "build": "tsc -b",
+    "start":"node ./dist/index.js",
+    "dev":"npm run build && npm run start"
+```
+### setup tsconfig.json
+create tsconfig.json file in the backend folder
+put
+```sh
+{
+    "extends": "@repo/typescript-config/base.json",
+     "compilerOptions":{
+        "rootDir": "./src",
+        "outDir":"./dist"
+      }
+}
+```
+init
+
+at last from root directory do
+```sh
+pnpm install
+```
+
+
