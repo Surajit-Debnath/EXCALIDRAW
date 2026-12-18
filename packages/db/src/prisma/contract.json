@@ -222,7 +222,7 @@
                 }
               },
               "photo": {
-                "nullable": false,
+                "nullable": true,
                 "type": {
                   "codecId": "pg/text@1",
                   "kind": "scalar"
@@ -487,7 +487,7 @@
                 "photo": {
                   "codecId": "pg/text@1",
                   "dataType": "pg/text",
-                  "nullable": false
+                  "nullable": true
                 }
               },
               "foreignKeys": [],
@@ -511,7 +511,7 @@
         "kind": "postgres-schema"
       }
     },
-    "storageHash": "8419ed13449483b9af0056eabcd7779b71ae3ec7af91d8c569d83dc32bd27432"
+    "storageHash": "5881509c4f50efb2182aa5ff74a11323fdac0a03a10431894d93f3df3ea0ba49"
   },
   "execution": {
     "executionHash": "853c175e2c94da5bf54cef1777cb5f172b8b869cbd9c0d92ea8718e2614a4e0b",
