@@ -1,6 +1,10 @@
 {
     "extends": "@repo/typescript-config/base.json",
     "compilerOptions": {
+        "declaration": false,
+        "declarationMap": false,
+        "emitDeclarationOnly": false,
+        "composite": false,
         "module": "preserve",
         "moduleResolution": "bundler",
         "resolveJsonModule": true,

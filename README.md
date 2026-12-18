@@ -99,3 +99,24 @@ pnpm exec prisma db migrate
 pnpm exec prisma db verify
 ```
  
+update package.json
+make type module
+```sh
+"exports": {
+    ".":"./src/prisma/db.ts"
+  }
+  ```
+if you see red squigly in db.ts file 
+update your tsconfig file with
+```sh
+ "compilerOptions": {
+    "declaration": false,
+    "declarationMap": false,
+    "emitDeclarationOnly": false,
+    "composite": false
+  }
+  ```
+  from root do 
+  ```sh
+  pnpm install
+  ```

@@ -1,8 +1,6 @@
 {
-  "name": "db",
+  "name": "@repo/db",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
   "exports": {
     ".":"./src/prisma/db.ts"
   },
@@ -18,7 +16,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "@prisma/orm-family-sql": "8.0.0-rc.28",
     "@prisma/orm-framework": "8.0.0-rc.28",
