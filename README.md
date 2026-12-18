@@ -76,4 +76,26 @@ pnpm add express @types/express
 ```sh
 pnpm add ws @types/ws
 ```
-
+### set up db package
+first initialize and configure package.json and tsconfig.json as previously 
+then run 
+npx or pnpm exec or pnpm dlx
+```sh
+pnpm exec prisma@latest orm init --yes --target postgres --authoring psl --write-env
+```
+then get the connection string fron neondb and paste in the env file
+then run 
+```sh 
+pnpm exec prisma contract emit
+```
+then run the following steps 
+```sh
+pnpm exec prisma migration plan --name init
+```
+```sh
+pnpm exec prisma db migrate
+```
+```sh
+pnpm exec prisma db verify
+```
+ 
